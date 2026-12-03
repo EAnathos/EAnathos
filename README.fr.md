@@ -100,7 +100,7 @@ Plateforme interactive pour apprendre l'identification des fourmis. Explore une 
 </td></tr>
 <tr><td>
 
-### 🧩 [Puzzle Multiplayer](https://puzzle-multiplayer.anathos.me/) · [GitHub](https://github.com/EAnathos/puzzle)
+### 🧩 [Puzzle Multiplayer](https://puzzle.anathos.me/) · [GitHub](https://github.com/EAnathos/puzzle-multiplayer)
 
 Puzzle collaboratif en temps réel. Plusieurs joueurs assemblent la même image ensemble sans compte : rejoins une partie avec un code et un pseudo, et regarde les curseurs et les pièces bouger en direct. État de jeu autoritatif côté serveur, aimantation magnétique des pièces, trois niveaux de difficulté (25 / 100 / 400 pièces).
 

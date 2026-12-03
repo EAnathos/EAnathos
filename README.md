@@ -100,7 +100,7 @@ Interactive platform to learn ant identification. Browse a structured taxonomic 
 </td></tr>
 <tr><td>
 
-### 🧩 [Puzzle Multiplayer](https://puzzle-multiplayer.anathos.me/) · [GitHub](https://github.com/EAnathos/puzzle)
+### 🧩 [Puzzle Multiplayer](https://puzzle.anathos.me/) · [GitHub](https://github.com/EAnathos/puzzle-multiplayer)
 
 Real-time collaborative jigsaw puzzle. Several players assemble the same image together with no account needed: join a game with a code and a nickname, and watch cursors and pieces move live. Server-authoritative game state, magnetic piece snapping, three difficulty levels (25 / 100 / 400 pieces).
 
